@@ -2,7 +2,7 @@
 
 Servidor MCP de **análise musical** usando music21 + FastMCP + Pydantic.
 
-Complementa o seu [MCP Music Toolkit](../mcp-music-toolkit) focado em construção:
+Complementa o seu [MIDI-compostion-tools-MCP](https://github.com/FernandoDaSilva-T/MIDI-compostion-tools-MCP) focado em construção:
 enquanto o toolkit **constrói** composições, este servidor **analisa** arquivos existentes.
 
 ---
